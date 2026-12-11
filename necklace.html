@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title> SOLEIL| necklace </title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Georgia, serif;
+    background: #fffaf8;
+    color: #493b36;
+}
+
+header {
+    text-align: center;
+    padding: 30px;
+    background: #f5e9e4;
+}
+
+header h1 {
+    font-size: 36px;
+    letter-spacing: 5px;
+    font-weight: normal;
+}
+
+nav {
+    padding: 18px;
+    text-align: center;
+    background: white;
+}
+
+nav a {
+    text-decoration: none;
+    color: #59443d;
+    margin: 15px;
+    font-size: 14px;
+}
+
+.heading {
+    text-align: center;
+    padding: 40px 10px 30px;
+}
+
+.heading h2 {
+    font-size: 30px;
+    font-weight: normal;
+    margin-bottom: 10px;
+}
+
+.heading p {
+    color: #947d73;
+    font-size: 14px;
+}
+
+.products {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    padding: 20px 7%;
+}
+
+.product {
+    text-align: center;
+    background: white;
+    padding-bottom: 22px;
+}
+
+.product img {
+    width: 100%;
+    height: 310px;
+    object-fit: cover;
+}
+
+.product h3 {
+    font-size: 19px;
+    font-weight: normal;
+    margin: 15px 0 8px;
+}
+
+.price {
+    color: #9a7161;
+    margin-bottom: 15px;
+}
+
+.product a {
+    display: inline-block;
+    text-decoration: none;
+    background: #8e685b;
+    color: white;
+    padding: 10px 25px;
+    font-size: 13px;
+}
+
+.product a:hover {
+    background: #62463d;
+}
+
+footer {
+    text-align: center;
+    padding: 25px;
+    background: #f5e9e4;
+    margin-top: 40px;
+}
+
+@media(max-width: 700px) {
+    .products {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 15px;
+        gap: 15px;
+    }
+
+    .product img {
+        height: 210px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <h1>SOLEIL</h1>
+</header>
+
+
+<section class="heading">
+    <h2>Necklace Collection</h2>
+    <p>Delicate details, timeless elegance.</p>
+</section>
+
+<section class="products">
+
+<div class="product">
+    <img src="necklace1.jpeg" alt="Gold necklace">
+    <p class="price">₹1,499</p>
+<button class="cart-btn">ADD TO CART</button>
+   
+</div>
+
+<div class="product">
+    <img src="necklace2.jpeg" alt="Pearl necklace">
+    <p class="price">₹1,899</p>
+<button class="cart-btn">ADD TO CART</button>
+    
+</div>
+
+<div class="product">
+    <img src="necklace3.jpeg" alt="Minimal necklace">
+ <p class="price">₹999</p>
+<button class="cart-btn">ADD TO CART</button>
+    
+</div>
+
+<div class="product">
+    <img src="necklace4.jpeg" alt="Statement necklace">
+ <p class="price">₹1,699</p>
+<button class="cart-btn">ADD TO CART</button>
+   </div>
+
+<div class="product">
+    <img src="necklace5.jpeg" alt="Layered necklace">
+<p class="price">₹2,199</p>
+<button class="cart-btn">ADD TO CART</button>
+    </div>
+
+<div class="product">
+    <img src="necklace6.jpeg" alt="Designer necklace">
+    <p class="price">₹1,299</p>
+<button class="cart-btn">ADD TO CART</button>
+    
+</div>
+<footer>
+SOLEIL · BLOOM IN YOUR OWN WAY
+</footer>
+</section>
+</body>
+</html>

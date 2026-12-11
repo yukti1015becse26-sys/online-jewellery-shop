@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | SOLEIL</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background: #fff8f5;
+            font-family: Georgia, serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            padding: 25px;
+        }
+
+        .signup-container {
+            width: 450px;
+            background: #fffdfb;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 8px 30px rgba(100, 70, 50, 0.12);
+        }
+
+        .logo {
+            text-align: center;
+            font-size: 30px;
+            letter-spacing: 7px;
+            color: #a78256;
+            margin-bottom: 12px;
+        }
+
+        .subtitle {
+            text-align: center;
+            color: #927e72;
+            margin-bottom: 30px;
+            font-size: 14px;
+        }
+
+        h2 {
+            text-align: center;
+            font-size: 27px;
+            font-weight: normal;
+            margin-bottom: 25px;
+            color: #493a35;
+        }
+
+        label {
+            display: block;
+            margin: 15px 0 8px;
+            color: #493a35;
+            font-size: 15px;
+        }
+
+        input {
+            width: 100%;
+            padding: 16px;
+            border: none;
+            outline: none;
+            border-radius: 9px;
+            background: #f0edf3;
+            font-size: 14px;
+        }
+
+        input:focus {
+            border: 1px solid #bd965e;
+        }
+
+        .signup-btn {
+            display: block;
+            width: 100%;
+            padding: 17px;
+            margin-top: 28px;
+            background: #b8860b;
+            color: white;
+            border: none;
+            border-radius: 9px;
+            font-size: 16px;
+            cursor: pointer;
+            text-align: center;
+        }
+
+        .signup-btn:hover {
+            background: #98700c;
+        }
+
+        .login-link {
+            text-align: center;
+            margin-top: 25px;
+            color: #493a35;
+            font-size: 14px;
+        }
+
+        .login-link a {
+            color: #a78256;
+            text-decoration: none;
+        }
+
+        .login-link a:hover {
+            text-decoration: underline;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <div class="signup-container">
+
+        <div class="logo">SOLEIL</div>
+
+        <p class="subtitle">A Little Sunshine, A Lot of Sparkle</p>
+
+        <h2>Create Your Account</h2>
+
+        <form action="index.html" method="get">
+
+            <label>Full Name</label>
+            <input type="text" placeholder="Enter your full name" required>
+
+            <label>Email Address</label>
+            <input type="email" placeholder="Enter your email" required>
+
+            <label>Password</label>
+            <input type="password" placeholder="Create a password" required>
+
+            <label>Confirm Password</label>
+            <input type="password" placeholder="Confirm your password" required>
+
+            <a href="HOMEPAGE.HTML" class="signup-btn"> 
+                Creat Account
+            </a>
+        </form>
+
+        <div class="login-link">
+            Already have an account?
+            <a href="login.html">Login</a>
+        </div>
+
+    </div>
+
+</body>
+</html>

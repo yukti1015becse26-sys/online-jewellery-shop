@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Collections | SOLEIL</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fffaf7;
+            font-family: Georgia, serif;
+            color: #493a35;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 7%;
+            border-bottom: 1px solid #e7d8cf;
+        }
+
+        .logo {
+            font-size: 30px;
+            letter-spacing: 7px;
+            color: #9d795c;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #493a35;
+            margin-left: 30px;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        nav a:hover {
+            color: #b18b55;
+        }
+
+        /* PAGE HEADING */
+        .heading {
+            text-align: center;
+            padding: 65px 20px 40px;
+        }
+
+        .heading p {
+            color: #b18b55;
+            letter-spacing: 4px;
+            font-size: 12px;
+            margin-bottom: 15px;
+        }
+
+        .heading h1 {
+            font-size: 43px;
+            font-weight: normal;
+            margin-bottom: 15px;
+        }
+
+        .heading span {
+            color: #b18b55;
+            font-style: italic;
+        }
+
+        .heading h4 {
+            font-size: 14px;
+            font-weight: normal;
+            color: #897c75;
+        }
+
+        .collections {
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            gap: 22px;
+            padding: 30px 7% 80px;
+        }
+
+        .card {
+            text-align: center;
+            overflow: hidden;
+        }
+
+        .card img {
+            width: 100%;
+            height: 330px;
+            object-fit: cover;
+            transition: 0.5s;
+        }
+
+        .card:hover img {
+            transform: scale(1.06);
+        }
+
+        .card h2 {
+            font-size: 21px;
+            font-weight: normal;
+            margin: 20px 0 10px;
+        }
+
+        .card p {
+            font-family: Arial, sans-serif;
+            font-size: 12px;
+            color: #897c75;
+            margin-bottom: 18px;
+        }
+
+        .card a {
+            display: inline-block;
+            text-decoration: none;
+            color: #9d795c;
+            border-bottom: 1px solid #b18b55;
+            padding-bottom: 5px;
+            font-size: 12px;
+            letter-spacing: 2px;
+        }
+
+        .card a:hover {
+            color: #493a35;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            background: #f6ede8;
+            color: #8b7569;
+            font-size: 13px;
+            letter-spacing: 1px;
+        }
+
+        @media(max-width: 900px) {
+            .collections {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+
+        @media(max-width: 550px) {
+            nav {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 7px;
+                font-size: 11px;
+            }
+
+            .collections {
+                grid-template-columns: 1fr;
+            }
+
+            .heading h1 {
+                font-size: 32px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <nav>
+        <div class="logo">SOLEIL</div>
+
+        <div>
+            <a href="index.html">HOME</a>
+            <a href="collections.html">COLLECTIONS</a>
+            <a href="about.html">ABOUT US</a>
+            <a href="contact.html">CONTACT</a>
+        </div>
+    </nav>
+
+    <section class="heading">
+        <p>DISCOVER SOLEIL</p>
+
+        <h1>Our <span>Collections</span></h1>
+
+        <h4>
+            Jewellery that tells your story,
+            one beautiful piece at a time.
+        </h4>
+    </section>
+
+    <section class="collections">
+
+        <div class="card">
+            <img src="earrings.jpeg" alt="Elegant earrings">
+
+            <h2>Everyday Glow</h2>
+
+            <p>Little details, endless elegance.</p>
+
+            <a href="earrings.html">EXPLORE COLLECTION</a>
+        </div>
+
+        <div class="card">
+            <img src="necklace.jpeg" alt="Beautiful necklace">
+
+            <h2>Golden Hour</h2>
+
+            <p>Shine brighter with timeless pieces.</p>
+
+            <a href="necklace.html">EXPLORE COLLECTION</a>
+        </div>
+
+        <div class="card">
+            <img src="ring.jpeg" alt="Elegant rings">
+
+            <h2>Soft Romance</h2>
+
+            <p>Delicate pieces made for special moments.</p>
+
+            <a href="ring.html">EXPLORE COLLECTION</a>
+        </div>
+
+        <div class="card">
+            <img src="bracelets.jpeg" alt="Beautiful bracelets">
+
+            <h2>Bold Bloom</h2>
+
+            <p>Make every moment unforgettable.</p>
+
+            <a href="bracelet.html">EXPLORE COLLECTION</a>
+        </div>
+
+    </section>
+
+    <footer>
+        © 2026 SOLEIL | A LITTLE SUNSHINE, A LOT OF SPARKLE.
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title> Soleil | Fine Jewellery </title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fffdf8;
+            font-family: Arial, sans-serif;
+       }
+       header {
+            padding: 20px 5%;
+            background-color: #fffdf8;
+        }
+
+        .top-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding-bottom: 18px;
+            border-bottom: 2px solid #d6aa50;
+        }
+
+        .logo {
+            font-family: Georgia, serif;
+            font-size: 34px;
+            color: #a66a24;
+            letter-spacing: 5px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #513b2b;
+            margin: 0 15px;
+            font-size: 14px;
+            letter-spacing: 1px;
+        }
+
+        nav a:hover {
+            color: #c18b32;
+        }
+
+        .icons {
+            font-size: 25px;
+            color: #a66a24;
+            cursor: pointer;
+        }
+       .search {
+            margin-top: 20px;
+        }
+
+        .search input {
+            width: 100%;
+            padding: 15px 20px;
+            border: 1px solid #d6aa50;
+            border-radius: 30px;
+            font-size: 15px;
+            background-color: transparent;
+            outline: none;
+        }
+
+        .search input:focus {
+            border: 1px solid #a66a24;
+        }
+        .banner {
+    height: 400px;
+    background-image: url("hero.jpg");
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    padding-top: 120px;
+    color: white;
+}
+
+.banner h1 {
+    font-family: Georgia;
+    font-size: 40px;
+}
+
+.banner p {
+    font-size: 18px;
+    margin: 20px;
+}
+.hero {
+    height: 550px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 30px 7%;
+    background-color: #fffaf0;
+}
+
+.hero-text {
+    width: 45%;
+    color: #604b30;
+}
+
+.hero-image {
+    width: 48%;
+    height: 480px;
+    overflow: hidden;
+    border-radius: 180px 180px 180px 180px;
+}
+
+.hero-image {
+    width: 50%;
+    height: 450px;
+    overflow: hidden;
+}
+
+.slider {
+    display: flex;
+    width: 300%;
+    height: 100%;
+    animation: slide 5s infinite;
+}
+
+.slider img {
+    width: 33.333%;
+    height: 100%;
+    object-fit: cover;
+}
+
+@keyframes slide {
+    0%, 28% {
+        transform: translateX(0);
+    }
+
+    33%, 61% {
+        transform: translateX(-33.333%);
+    }
+
+    66%, 94% {
+        transform: translateX(-66.666%);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <div class="top-header">
+
+            <div class="logo">
+                SOLEIL
+            </div>
+
+            <nav>
+                <a href="#">HOME</a>
+                <a href="collection.html">COLLECTIONS</a>
+                <a href="#">ABOUT US</a>
+                <a href="#">CONTACT</a>
+            </nav>
+
+        </div>
+
+        <div class="search">
+            <input type="text"
+            placeholder="Search for your favourite jewellery">
+        </div>
+<section class="hero">
+
+    <div class="hero-text">
+        <p class="subtitle">THE ART OF ELEGANCE</p>
+
+        <h1>A Little Sunshine,<br>
+        A Lot of Sparkle.</h1>
+
+        <p>Discover jewellery that makes every moment special.</p>
+
+        <button>Explore Collection</button>
+    </div>
+   <div class="hero-image">
+    <div class="slider"> 
+        <img src="banner1.jpeg" alt="Soleil Jewellery Model">
+        <img src="banner2.jpeg" alt="Soleil Jewellery Model">
+        <img src="banner3.jpeg" alt="Soleil Jewellery Model">
+        </div>
+    </div>
+
+</section>
+
+
+    </header>
+    
+
+</body>
+</html>

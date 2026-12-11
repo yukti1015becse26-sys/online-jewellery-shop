@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SOLEIL | Bracelets</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #fbf7f3;
+            font-family: Georgia, serif;
+            color: #554438;
+        }
+
+        header {
+            text-align: center;
+            padding: 35px 15px;
+        }
+
+        header h1 {
+            font-size: 32px;
+            letter-spacing: 6px;
+            font-weight: normal;
+        }
+
+        header p {
+            margin-top: 12px;
+            font-size: 14px;
+            color: #927b6c;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 35px 25px;
+            padding: 30px 7%;
+        }
+
+        .product {
+            text-align: center;
+            padding-bottom: 20px;
+        }
+
+        .product img {
+            width: 100%;
+            height: 300px;
+            object-fit: cover;
+        }
+
+        .product h3 {
+            font-size: 19px;
+            font-weight: normal;
+            margin-top: 17px;
+        }
+
+        .product p {
+            margin-top: 12px;
+            font-size: 17px;
+        }
+
+        .cart-btn {
+            background-color: #9b765f;
+            color: white;
+            border: none;
+            padding: 12px 25px;
+            margin-top: 15px;
+            font-size: 12px;
+            letter-spacing: 2px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .cart-btn:hover {
+            background-color: #6f5040;
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            color: #927b6c;
+            letter-spacing: 2px;
+        }
+
+        @media (max-width: 700px) {
+            .products {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 25px 15px;
+                padding: 20px;
+            }
+
+            .product img {
+                height: 210px;
+            }
+        }
+
+        @media (max-width: 400px) {
+            .products {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>SOLEIL</h1>
+        <p>Delicate details, timeless beauty.</p>
+    </header>
+
+    <section class="products">
+
+        <div class="product">
+            <img src="bracelets.jpeg" alt="Elegant Bracelet">
+           <p>₹899</p>
+            <button class="cart-btn">ADD TO CART</button>
+        </div>
+
+        <div class="product">
+            <img src="bracelet2.jpeg" alt="Golden Bracelet">
+            <p>₹799</p>
+            <button class="cart-btn">ADD TO CART</button>
+        </div>
+
+        <div class="product">
+            <img src="bracelet3.jpeg" alt="Floral Bracelet">
+            <p>₹749</p>
+            <button class="cart-btn">ADD TO CART</button>
+        </div>
+
+        <div class="product">
+            <img src="bracelet4.jpeg" alt="Crystal Bracelet">
+            <p>₹999</p>
+            <button class="cart-btn">ADD TO CART</button>
+        </div>
+
+        <div class="product">
+            <img src="bracelet5.jpeg" alt="Minimal Bracelet">
+            <p>₹649</p>
+            <button class="cart-btn">ADD TO CART</button>
+        </div>
+
+        <div class="product">
+            <img src="bracelet6.jpeg" alt="Pearl Bracelet">
+           <p>₹899</p>
+            <button class="cart-btn">ADD TO CART</button>
+        </div>
+
+    </section>
+
+    <footer>
+        SOLEIL — MADE WITH LOVE
+    </footer>
+
+</body>
+</html>
